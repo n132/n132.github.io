@@ -111,9 +111,12 @@ layout: default
      as tall as its rows — no dead space under the last item. */
   .about-col-news .news .table-responsive { max-height: none !important; }
   .about-col-news .news table {
+    width: 100%;
+    table-layout: fixed;
     margin-bottom: 0;
     border-collapse: collapse;   /* kill Bootstrap's border-spacing offset */
   }
+  .about-col-news .news td { overflow-wrap: anywhere; }
   /* Bootstrap sets cell padding via `.table > :not(caption) > * > *`, which
      outranks a plain `td` selector — match that specificity to override it. */
   .about-col-news .news table > :not(caption) > * > * {
