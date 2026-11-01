@@ -4,19 +4,19 @@
     - .paper-venue  : venue + year (e.g. "USENIX Security 2024")
     - .paper-bibtex : hidden <script type="text/plain"> holding the BibTeX entry;
                       the sibling <button class="cite-btn"> copies it to the clipboard.
-  Newest first.
+  Display order: ARVO, then Kermes.
 -->
 <div class="paper-list">
 
   <div class="paper">
     <a class="paper-title" href="{{ '/assets/pdf/arvo.pdf' | relative_url }}" target="_blank" rel="noopener">ARVO: Atlas of Reproducible Vulnerabilities for Open-Source Software (Distinguished Paper Award)</a>
-    <div class="paper-authors"><span class="me">Xiang Mei</span>, Jordi Del Castillo, Pulkit Singh Singaria, Haoran Xi, Abdelouahab Benchikh, Tiffany Bao, Ruoyu Wang, Yan Shoshitaishvili, Adam Doupé, Hammond Pearce, Brendan Dolan-Gavitt</div>
-    <div class="paper-venue">2026 11th IEEE European Symposium on Security and Privacy (EuroS&amp;P)</div>
-    <div class="paper-links">
-      <a href="{{ '/assets/pdf/arvo.pdf' | relative_url }}" target="_blank" rel="noopener">PDF</a>
-      <a href="https://github.com/n132/ARVO" target="_blank" rel="noopener">Code</a>
-      <button type="button" class="cite-btn">Cite</button>
-      <script type="text/plain" class="paper-bibtex">@INPROCEEDINGS{11624217,
+    <div class="paper-authors"><span class="me">Xiang Mei</span>, Jordi Del Castillo, Pulkit Singh Singaria, Haoran Xi, Abdelouahab Benchikh, Tiffany Bao, Ruoyu Wang, Yan Shoshitaishvili, Adam Doupé, Hammond Pearce, <span class="paper-last-author">Brendan Dolan-Gavitt <span class="paper-venue">· EuroS&amp;P 2027</span></span>
+      <span class="paper-links">
+        <a href="{{ '/assets/pdf/arvo.pdf' | relative_url }}" target="_blank" rel="noopener">PDF</a>
+        <a href="https://github.com/n132/ARVO" target="_blank" rel="noopener">Code</a>
+        <a href="https://huggingface.co/datasets/n132n132/ARVO" target="_blank" rel="noopener">Dataset</a>
+        <button type="button" class="cite-btn">Cite</button>
+        <script type="text/plain" class="paper-bibtex">@INPROCEEDINGS{11624217,
   author={Mei, Xiang and Castillo, Jordi Del and Singh Singaria, Pulkit and Xi, Haoran and Benchikh, Abdelouahab and Bao, Tiffany and Wang, Ruoyu and Shoshitaishvili, Yan and Doupé, Adam and Pearce, Hammond and Dolan-Gavitt, Brendan},
   booktitle={2026 IEEE 11th European Symposium on Security and Privacy (EuroS&P)},
   title={ARVO: Atlas of Reproducible Vulnerabilities for Open-Source Software},
@@ -26,8 +26,32 @@
   pages={860-873},
   keywords={Fuzzing;Security;Computer bugs;Printing;Software;Manuals;Codes;Accuracy;Labeling;Open source software;vulnerability dataset;reproducibility;open-source software},
   doi={10.1109/EuroSP68448.2026.00060}}</script>
+      </span>
     </div>
-    <p class="paper-abstract">Achieving reproducibility, quantity, and diversity in vulnerability datasets has long been viewed as an inherent three-way trade-off, where improving one dimension often comes at the cost of the others. In practice, reproducibility has been the dimension most often neglected. This has limited what can be automatically extracted from historical bug datasets, and has reduced their utility for downstream security research. In this work, we propose a method to produce a new security dataset which ensures reproducibility for diverse vulnerabilities at scale by identifying the key obstacles to large-scale bug reproduction and addressing them with general solutions. Using this method, we introduce full reproducibility to the largest open source software vulnerability dataset (OSS-Fuzz) and construct the ARVO dataset (an Atlas of Reproducible Vulnerabilities in Open-source software). ARVO is a large-scale dataset consisting of over 6,100 real-world vulnerabilities across 311 projects. Focusing on reproducibility, ARVO differs from existing datasets by providing each vulnerability in a form that can be consistently rebuilt, triggered, and analyzed across versions. Reproducibility also enables automatic identification of the corresponding patch for each vulnerability and supports direct interaction with vulnerabilities after code changes, capabilities that existing large-scale datasets do not provide. In our evaluation, ARVO successfully reproduces 81% of vulnerabilities and achieves 89.4% accuracy on the located patches. We also discuss ARVO’s influence on both upstream practices and downstream security research.</p>
+    <div class="paper-abstract-wrap" role="region" aria-label="ARVO abstract" tabindex="0">
+      <p class="paper-abstract">Achieving reproducibility, quantity, and diversity in vulnerability datasets has long been viewed as an inherent three-way trade-off, where improving one dimension often comes at the cost of the others. In practice, reproducibility has been the dimension most often neglected. This has limited what can be automatically extracted from historical bug datasets, and has reduced their utility for downstream security research. In this work, we propose a method to produce a new security dataset which ensures reproducibility for diverse vulnerabilities at scale by identifying the key obstacles to large-scale bug reproduction and addressing them with general solutions. Using this method, we introduce full reproducibility to the largest open source software vulnerability dataset (OSS-Fuzz) and construct the ARVO dataset (an Atlas of Reproducible Vulnerabilities in Open-source software). ARVO is a large-scale dataset consisting of over 6,100 real-world vulnerabilities across 311 projects. Focusing on reproducibility, ARVO differs from existing datasets by providing each vulnerability in a form that can be consistently rebuilt, triggered, and analyzed across versions. Reproducibility also enables automatic identification of the corresponding patch for each vulnerability and supports direct interaction with vulnerabilities after code changes, capabilities that existing large-scale datasets do not provide. In our evaluation, ARVO successfully reproduces 81% of vulnerabilities and achieves 89.4% accuracy on the located patches. We also discuss ARVO’s influence on both upstream practices and downstream security research.</p>
+    </div>
+  </div>
+
+  <div class="paper">
+    <a class="paper-title" href="{{ '/assets/pdf/kermes.pdf' | relative_url }}" target="_blank" rel="noopener">Kermes: Systematically Unveiling Kernel Memory Region Exploitation Potential</a>
+    <div class="paper-authors"><span class="me">Xiang Mei</span>, Jennifer Miller, Tiffany Bao, Ruoyu Wang, Adam Doupé, Kyle Zeng, <span class="paper-last-author">Yan Shoshitaishvili <span class="paper-venue">· NDSS Symposium 2027</span></span>
+      <span class="paper-links">
+        <a href="{{ '/assets/pdf/kermes.pdf' | relative_url }}" target="_blank" rel="noopener">PDF</a>
+        <button type="button" class="cite-btn" title="Copy provisional BibTeX citation">Cite</button>
+        <script type="text/plain" class="paper-bibtex">@inproceedings{mei2027kermes,
+  author = {Xiang Mei and Jennifer Miller and Tiffany Bao and Ruoyu Wang and Adam Doupé and Kyle Zeng and Yan Shoshitaishvili},
+  title = {Kermes: Systematically Unveiling Kernel Memory Region Exploitation Potential},
+  booktitle = {Proceedings of the Network and Distributed System Security Symposium (NDSS)},
+  year = {2027},
+  doi = {10.14722/ndss.2027.232942},
+  note = {To appear}
+}</script>
+      </span>
+    </div>
+    <div class="paper-abstract-wrap" role="region" aria-label="Kermes abstract" tabindex="0">
+      <p class="paper-abstract">Linux kernel exploitation begins with vulnerability triage to form an initial primitive, then proceeds to primitive escalation, and ends in achieving privilege escalation. The effort to protect Linux against attackers seeking to escalate their privileges has been an active battle between new mitigations being proposed and new ways of bypassing those mitigations being discovered. Though this battle is still ongoing, each new mitigation raises the bar for attackers, prompting the discovery of increasingly novel techniques to bypass them. In this paper, we propose a methodology to systematically study kernel memory regions and analyze their capabilities to be misused during exploitation, leading us to discover ten novel exploitation techniques. Through our analysis we uncovered techniques capable of bypassing both upstream Control Flow Integrity mitigations supported by the x86-64 Linux kernel, kCFI and FineIBT (including its paranoid mode). These techniques improve on existing BPF JIT spray techniques to craft kCFI hashes out of JIT instructions and to create a valid FineIBT target. We also discover a novel stack pivoting technique ret2enter which enables a stable stack pivot to a nearby virtual memory page without any general purpose register control, removing a prerequisite that existing pivots require. Evaluating the techniques on all current longterm kernel releases and inside complete exploits for real-world CVEs, we find that most of them carry an exploit to root with the reliability of the original. We propose and evaluate mitigations against the most impactful techniques and discuss potential mitigations against the remaining techniques which are difficult to fully mitigate.</p>
+    </div>
   </div>
 
 </div>
